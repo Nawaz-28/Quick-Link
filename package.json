@@ -1,0 +1,16 @@
+{
+  "name": "task1-url-shortener",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack URL shortener for CodeAlpha Task 1 using Express and JSON file storage",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

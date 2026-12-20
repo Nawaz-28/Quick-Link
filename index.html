@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create short, shareable links from long URLs with QuickLink.">
+  <title>QuickLink | URL Shortener</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="/"><span class="logo-mark">↗</span> QuickLink</a>
+    <span class="header-label">URL SHORTENER</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow"><span class="pulse"></span> SIMPLE · FAST · SHAREABLE</p>
+      <h1>Long links.<br><span>Short stories.</span></h1>
+      <p class="intro">Turn long URLs into clean, compact links that are easy to share anywhere.</p>
+
+      <form id="shorten-form" class="form-card">
+        <label for="url-input">Paste your long URL</label>
+        <div class="form-row">
+          <input id="url-input" type="url" placeholder="https://example.com/your/long/link" required>
+          <button id="shorten-button" type="submit">Shorten link <span>↗</span></button>
+        </div>
+        <p class="hint">Use a complete http:// or https:// URL.</p>
+      </form>
+
+      <div id="result" class="result hidden" aria-live="polite">
+        <div class="result-info">
+          <p class="result-label">YOUR SHORT LINK</p>
+          <a id="short-url" href="#" target="_blank" rel="noopener noreferrer"></a>
+        </div>
+        <button id="copy-button" class="copy-button" type="button">Copy link</button>
+      </div>
+      <p id="message" class="message" aria-live="polite"></p>
+    </section>
+
+    <section class="history">
+      <div class="history-heading">
+        <div><p class="eyebrow">YOUR SAVED LINKS</p><h2>Link history</h2></div>
+        <button id="refresh-button" class="refresh-button" type="button">↻ Refresh</button>
+      </div>
+      <div id="links-list" class="links-list"><div class="empty">Loading links…</div></div>
+    </section>
+  </main>
+
+  <footer><strong>QuickLink</strong><span>Built with Node.js · Express · HTML · CSS · JavaScript</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
